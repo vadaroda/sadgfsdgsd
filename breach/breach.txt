@@ -1,0 +1,8 @@
+"Breach"
+{
+	"base"		"base"
+	"title"		"Breach"
+	"category"	"pvp"
+	"maps"		"vodoroda_whendaybreaks"
+	"menusystem"	"1"
+}
